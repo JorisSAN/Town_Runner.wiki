@@ -1,5 +1,4 @@
-## Component that handles the rigidbody for an Actor with the help of ReactPhysic3D engine
-## This class is child class of Component (rajouter lien)
+## Component that handles the rigidbody for an Actor with the help of ReactPhysic3D engine. This class is child class of Component (rajouter lien)
 
 ***
 ### Class constructor. Call parent class constructor with ownerP and assign a value to _rigidbody with transform and _world. With this constructor, the default update order is assigned.
