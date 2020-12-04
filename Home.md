@@ -1,4 +1,6 @@
 # Welcome to the Town_Runner wiki!
+***
+
 
 ### Town Runner is a videogame made by 4 ARTFX students - Joris Sanchez - Gabriel - Liza - Victor Giroux
 
