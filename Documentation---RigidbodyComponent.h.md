@@ -2,7 +2,7 @@
 ## This class is child class of Component (rajouter lien)
 
 ***
-Class constructor, call parent class constructor with ownerP and assign a value to _rigidbody with transform and _world.
+### Class constructor, call parent class constructor with ownerP and assign a value to _rigidbody with transform and _world.
     RigidbodyComponent(Actor* ownerP, Transform transform, PhysicsWorld* _world);
 
 ***
