@@ -8,4 +8,4 @@ The game is a FPS runner written in C++, using [Diligent Engine](https://github.
 
 
 ***
-Wiki concernant le code C++
+[Wiki about C++](https://github.com/JorisSAN/Town_Runner/wiki/Documentation---Home)
