@@ -30,10 +30,12 @@
 ****
 ### How to use it ? 
 In order to use the React Physic engine, you have to initialize it and keep track of it.
+
 `ReactPhysic* _reactPhysic = new ReactPhysic();`
 
 
 Then you have to upload it at each frame, so the Physic World can be update with the rendering one.
+
 `_reactPhysic->Update();`
 
 
