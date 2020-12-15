@@ -62,21 +62,13 @@ When you create a new body in the world, it is of dynamic type by default. You c
 
 Your RigidBody will be updated via the ReactPhysic update, all you have to do is to make sure to call _reactPhysic->Update() at each frame.
 
-    `//Create a plane`
-    `Plane*                    plane = new Plane(Init, m_BackgroundMode, "plane1");`
-    `plane1->setPosition(float3(0, 0, 0));`
+    //Create a plane
+    Plane*                    plane = new Plane(Init, m_BackgroundMode, "plane1");
+    plane1->setPosition(float3(0, 0, 0));
     
 
-    `//rb`
-    `reactphysics3d::Transform planeTransform(reactphysics3d::Vector3(0, -1, 0), reactphysics3d::Quaternion::identity());`
-    `RigidbodyComponent* rigidbodyPlane = new RigidbodyComponent(plane ->GetActor(), planeTransform, _reactPhysic->GetPhysicWorld());
+    //rb
+    reactphysics3d::Transform planeTransform(reactphysics3d::Vector3(0, -1, 0), reactphysics3d::Quaternion::identity());
+    RigidbodyComponent* rigidbodyPlane = new RigidbodyComponent(plane ->GetActor(), planeTransform, _reactPhysic->GetPhysicWorld());
     rigidbody->GetRigidBody()->setType(BodyType::STATIC);
-    planeTransform->addComponent(rigidbody);`
-
-
-Then you have to upload it at each frame, so the Physic World can be update with the rendering one.
-
-`_reactPhysic->Update();`
-
-
-If you want to add something specific to the physic world (like a rigidbody), please go refer to the "How to use it ?" section of the corresponding object.
+    planeTransform->addComponent(rigidbody);
