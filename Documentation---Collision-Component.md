@@ -79,7 +79,9 @@ In order to use a collision component, you first need a rigidbody. I'll take the
 Then you can attach as many as collision component as you want to your Rigidbody.
 
 To create a collision you first have to choose a collision shape. I won't details all the collision shape here, only the one that I use as an example. To see all collision shape of ReactPhysic, please go refer to the part 11.1 of the [ReactPhysics documentation](https://www.reactphysics3d.com/usermanual.html).
+
 Here we will create a box shape, in order to create it, you only need to specify the three half extents dimensions of the box in the three X, Y and Z directions. It's a ReactPhysic component so don't forget to use the Vector3 of ReactPhysics.
+
 Then with this shape and the actor that you're using, you call the collision component constructor. After that, you add your collider to your RigidBody and to your Collision Component (here for optimisation, it's done in one line).
 Finally don't forget to add your comoponent to your actor.
 
