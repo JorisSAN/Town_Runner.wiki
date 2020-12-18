@@ -81,7 +81,7 @@ Then you can attach as many as collision component as you want.
 To create a collision you first have to choose a collision shape. I won't details all the collision shape here, only the one that I use as an example. To see all collision shape of ReactPhysic, please go refer to the part 11.1 of the [ReactPhysics documentation](https://www.reactphysics3d.com/usermanual.html) .
 
 
-
+`
 //Create a plane
 
 Plane* plane = new Plane(Init, m_BackgroundMode, "plane1");
@@ -102,3 +102,4 @@ BoxShape* boxShape = _reactPhysic->GetPhysicCommon()->createBoxShape(reactphysic
 CollisionComponent* colisionComponent = new CollisionComponent(plane->GetActor(), boxShape);
 colisionComponent->SetCollider(rigidbodyPlane->GetRigidBody()->addCollider(boxShape, planeTransform));
 actor->addComponent(colisionComponent);
+`
