@@ -6,3 +6,5 @@
 [RigidbodyComponent](https://github.com/JorisSAN/Town_Runner/wiki/Documentation---Rigidbody-Component)
 
 [CollisionComponent](https://github.com/JorisSAN/Town_Runner/wiki/Documentation---Collision-Component)
+
+[Raycast](https://github.com/JorisSAN/Town_Runner/wiki/Documentation---Raycast)
