@@ -83,7 +83,7 @@ To create a collision you first have to choose a collision shape. I won't detail
 
 
 //Create a plane
-Plane*                    plane = new Plane(Init, m_BackgroundMode, "plane1");
+Plane* plane = new Plane(Init, m_BackgroundMode, "plane1");
 plane1->setPosition(float3(0, 0, 0));
 
 
@@ -94,7 +94,7 @@ rigidbody->GetRigidBody()->setType(BodyType::STATIC);
 planeTransform->addComponent(rigidbody);
 
 
- //collision
+//collision
 BoxShape* boxShape = _reactPhysic->GetPhysicCommon()->createBoxShape(reactphysics3d::Vector3(2.5, 2.5, 2.5));
 CollisionComponent* colisionComponent = new CollisionComponent(plane->GetActor(), boxShape);
 colisionComponent->SetCollider(rigidbodyPlane->GetRigidBody()->addCollider(boxShape, planeTransform));
