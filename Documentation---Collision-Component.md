@@ -81,25 +81,24 @@ Then you can attach as many as collision component as you want.
 To create a collision you first have to choose a collision shape. I won't details all the collision shape here, only the one that I use as an example. To see all collision shape of ReactPhysic, please go refer to the part 11.1 of the [ReactPhysics documentation](https://www.reactphysics3d.com/usermanual.html) .
 
 
-`
-//Create a plane
 
-Plane* plane = new Plane(Init, m_BackgroundMode, "plane1");
-plane1->setPosition(float3(0, 0, 0));
+`//Create a plane`
 
-
-//rb
-
-reactphysics3d::Transform planeTransform(reactphysics3d::Vector3(0, -1, 0), reactphysics3d::Quaternion::identity());
-RigidbodyComponent* rigidbodyPlane = new RigidbodyComponent(plane ->GetActor(), planeTransform, _reactPhysic->GetPhysicWorld());
-rigidbody->GetRigidBody()->setType(BodyType::STATIC);
-planeTransform->addComponent(rigidbody);
+`Plane* plane = new Plane(Init, m_BackgroundMode, "plane1");`
+`plane1->setPosition(float3(0, 0, 0));`
 
 
-//collision
+`//rb`
 
-BoxShape* boxShape = _reactPhysic->GetPhysicCommon()->createBoxShape(reactphysics3d::Vector3(2.5, 2.5, 2.5));
-CollisionComponent* colisionComponent = new CollisionComponent(plane->GetActor(), boxShape);
-colisionComponent->SetCollider(rigidbodyPlane->GetRigidBody()->addCollider(boxShape, planeTransform));
-actor->addComponent(colisionComponent);
-`
+`reactphysics3d::Transform planeTransform(reactphysics3d::Vector3(0, -1, 0), reactphysics3d::Quaternion::identity());`
+`RigidbodyComponent* rigidbodyPlane = new RigidbodyComponent(plane ->GetActor(), planeTransform, _reactPhysic->GetPhysicWorld());`
+`rigidbody->GetRigidBody()->setType(BodyType::STATIC);`
+`planeTransform->addComponent(rigidbody);`
+
+
+`//collision`
+
+`BoxShape* boxShape = _reactPhysic->GetPhysicCommon()->createBoxShape(reactphysics3d::Vector3(2.5, 2.5, 2.5));`
+`CollisionComponent* colisionComponent = new CollisionComponent(plane->GetActor(), boxShape);`
+`colisionComponent->SetCollider(rigidbodyPlane->GetRigidBody()->addCollider(boxShape, planeTransform));`
+`actor->addComponent(colisionComponent);`
