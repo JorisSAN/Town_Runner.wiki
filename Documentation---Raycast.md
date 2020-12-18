@@ -1,54 +1,74 @@
 ## System that allow us to perform raycast against RigidBodies and CollisionComponent. We can then perform custom behaviour for our collisions.
+Here the Vector3 are the ReactPhysic's one, not the Dilligent's one.
 
 ***
-Raycast();
+### Constructor
+Raycast()
 
 ***
-Raycast(Vector3 startPoint, Vector3 EndPoint);
+### Constructor
+Raycast(Vector3 startPoint, Vector3 EndPoint)
 
 ***
-~Raycast();
+### Destructor
+~Raycast()
 
 ***
-void SetRaycastPosition(Vector3 startPoint, Vector3 EndPoint);
+### Setter
+void SetRaycastPosition(Vector3 startPoint, Vector3 EndPoint)
 
 ***
-CollisionBody* GetRaycastInfoCollisionBody() { return _raycastInfo.body; }
+### Getter for RaycastInfo Body
+CollisionBody* GetRaycastInfoCollisionBody()
 
 ***
-Collider* GetRaycastInfoCollider() { return _raycastInfo.collider; }
+### Getter for RaycastInfo Collider
+Collider* GetRaycastInfoCollider()
 
 ***
-decimal GetRaycastInfoHitFraction() { return _raycastInfo.hitFraction; }
-***
-int GetRaycastInfoMeshSubpart() { return _raycastInfo.meshSubpart; }
+### Getter for RaycastInfo Hit Fraction
+decimal GetRaycastInfoHitFraction()
 
 ***
-int GetRaycastInfoTriangleIndex() { return _raycastInfo.triangleIndex; }
+### Getter for RaycastInfo Mesh Shubpart
+int GetRaycastInfoMeshSubpart()
 
 ***
-Vector3 GetRaycastInfoVectorNormal() { return _raycastInfo.worldNormal; }
+### Getter for RaycastInfo body
+int GetRaycastInfoTriangleIndex()
 
 ***
-Vector3 GetRaycastInfoWorldPoint() { return _raycastInfo.worldPoint; }
+### Getter for RaycastInfo Vector normal
+Vector3 GetRaycastInfoVectorNormal()
 
 ***
-void UseRaycast(PhysicsWorld* world, MyRaycastCallback raycastCallback);
+### Getter for RaycastInfo World point of impact
+Vector3 GetRaycastInfoWorldPoint()
 
 ***
-bool UseRaycastBody(CollisionBody* body);
+### This function is for using the raycast against multiple bodies (all the one that he will encounter)
+void UseRaycast(PhysicsWorld* world, MyRaycastCallback raycastCallback)
 
 ***
-bool UseRaycastCollider(Collider* collider);
+### Raycast against a specific collider body or rigidbody, return true if the collision happend
+bool UseRaycastBody(CollisionBody* body)
 
 ***
-Vector3 _startPoint;
+### Raycast against a specific collider, return true if the collision happend
+bool UseRaycastCollider(Collider* collider)
+
+***
+### Start position of the Raycast
+Vector3 _startPoint
 
 ***   
-Vector3 _endPoint;
+### End poisition of the Raycast
+Vector3 _endPoint
 
 ***   
-Ray     _ray;
+### Raycast in the ReactPhysics engine
+Ray     _ray
 
 ***
-RaycastInfo _raycastInfo;
+### Struct that will old all the data for a raycast when it will it something
+RaycastInfo _raycastInfo
