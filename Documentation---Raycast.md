@@ -18,6 +18,10 @@ Raycast(Vector3 startPoint, Vector3 EndPoint)
 void SetRaycastPosition(Vector3 startPoint, Vector3 EndPoint)
 
 ***
+## Getter for a Ray
+Ray GetRay()
+
+***
 ### Getter for RaycastInfo Body, pointer to the collision body or rigid body that has been hit by the ray 
 CollisionBody* GetRaycastInfoCollisionBody()
 
@@ -72,3 +76,20 @@ Ray     _ray
 ***
 ### Struct that will old all the data for a raycast when it will it something
 RaycastInfo _raycastInfo
+
+***
+## How to use it ?
+
+It's really simple to use, first create a start and end point, then create a Ray
+
+`// Create the ray`
+`reactphysics3d::Vector3 startPoint(0, 5, 0);`
+`reactphysics3d::Vector3 endPoint(0, -5, 0);`
+`Raycast                 ray1(startPoint, endPoint);`
+`Ray     ray(startPoint, endPoint);`
+
+`// Create an instance of your callback class`
+`MyRaycastCallback callbackObject;`
+
+`// Raycast test`
+`_reactPhysic->GetPhysicWorld()->raycast(ray1.GetRay(), &callbackObject);`
