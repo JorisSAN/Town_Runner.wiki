@@ -18,15 +18,15 @@ Raycast(Vector3 startPoint, Vector3 EndPoint)
 void SetRaycastPosition(Vector3 startPoint, Vector3 EndPoint)
 
 ***
-### Getter for RaycastInfo Body
+### Getter for RaycastInfo Body, pointer to the collision body or rigid body that has been hit by the ray 
 CollisionBody* GetRaycastInfoCollisionBody()
 
 ***
-### Getter for RaycastInfo Collider
+### Getter for RaycastInfo Collider, pointer to the collider that has been hit by the ray
 Collider* GetRaycastInfoCollider()
 
 ***
-### Getter for RaycastInfo Hit Fraction
+### Getter for RaycastInfo Hit Fraction, fraction distance of the hit point between startPoint and endPoint of the ray. The hit point p is such that p = startPoint + hitFraction ⋅ (endPoint - startPoint)
 decimal GetRaycastInfoHitFraction()
 
 ***
@@ -34,15 +34,15 @@ decimal GetRaycastInfoHitFraction()
 int GetRaycastInfoMeshSubpart()
 
 ***
-### Getter for RaycastInfo body
+### Getter for RaycastInfo triangle index
 int GetRaycastInfoTriangleIndex()
 
 ***
-### Getter for RaycastInfo Vector normal
+### Getter for RaycastInfo, surface normal of the collider at the hit point in world-space coordinates 
 Vector3 GetRaycastInfoVectorNormal()
 
 ***
-### Getter for RaycastInfo World point of impact
+### Getter for RaycastInfo, return hit point in world-space coordinates 
 Vector3 GetRaycastInfoWorldPoint()
 
 ***
