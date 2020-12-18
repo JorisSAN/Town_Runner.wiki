@@ -75,8 +75,12 @@
 ***
 ### How to use it ?
 
-In order to use a collision component, you first need a rigidbody. I'll take the exact same example of the "How to use it ? " section from the Rigidbody Component.
+In order to use a collision component, you first need a rigidbody. I'll take the exact same example of the "How to use it ? " section from the Rigidbody Component. I will not details the first part then,only the one that interest us.
 Then you can attach as many as collision component as you want.
+
+To create a collision you first have to choose a collision shape. I won't details all the collision shape here, only the one that I use as an example. To see all collision shape of ReactPhysic, please go refer to the part 11.1 of the [ReactPhysics documentation](https://www.reactphysics3d.com/usermanual.html) .
+
+
 
 //Create a plane
 Plane*                    plane = new Plane(Init, m_BackgroundMode, "plane1");
