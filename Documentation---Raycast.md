@@ -80,16 +80,16 @@ RaycastInfo _raycastInfo
 ***
 ## How to use it ?
 
-It's really simple to use, first create a start and end point, then create a Ray
+It's really simple to use, first create a start and end point, then create a RayCast with it. Create an element of type MyRaycastCallback, that will handle the callback after a collision. Then perform the Raycast by calling raycast function of ReactPhysic with the Ray of the Raycast and the callback class.
 
 `// Create the ray`
 `reactphysics3d::Vector3 startPoint(0, 5, 0);`
 `reactphysics3d::Vector3 endPoint(0, -5, 0);`
-`Raycast                 ray1(startPoint, endPoint);`
-`Ray     ray(startPoint, endPoint);`
+`Raycast ray(startPoint, endPoint);`
+
 
 `// Create an instance of your callback class`
 `MyRaycastCallback callbackObject;`
 
 `// Raycast test`
-`_reactPhysic->GetPhysicWorld()->raycast(ray1.GetRay(), &callbackObject);`
+`_reactPhysic->GetPhysicWorld()->raycast(ray.GetRay(), &callbackObject);`
