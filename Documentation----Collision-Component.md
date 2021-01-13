@@ -99,7 +99,7 @@ Finally don't forget to add your comoponent to your actor.
 
 `//rb`
 
-`reactphysics3d::Transform planeTransform(reactphysics3d::Vector3(0, -1, 0), reactphysics3d::Quaternion::identity());`
+`reactphysics3d::Transform planeTransform(reactphysics3d::Vector3(0, 0, 0), reactphysics3d::Quaternion::identity());`
 
 `RigidbodyComponent* rigidbodyPlane = new RigidbodyComponent(plane ->GetActor(), planeTransform, _reactPhysic->GetPhysicWorld());`
 
@@ -115,7 +115,9 @@ Finally don't forget to add your comoponent to your actor.
 
 `CollisionComponent* colisionComponent = new CollisionComponent(plane->GetActor(), boxShape);`
 
-`colisionComponent->SetCollider(rigidbodyPlane->GetRigidBody()->addCollider(boxShape, planeTransform));`
+`reactphysics3d::Transform  baseCollisionTransform(reactphysics3d::Vector3::zero(), reactphysics3d::Quaternion::identity());`
+
+`colisionComponent->SetCollider(rigidbodyPlane->GetRigidBody()->addCollider(boxShape, baseCollisionTransform));`
 
 `actor->addComponent(colisionComponent);`
 
