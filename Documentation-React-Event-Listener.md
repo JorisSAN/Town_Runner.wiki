@@ -11,8 +11,12 @@ This class inherit directly from the EventListener of ReactPhysics3D. In order t
 
 ## How to use it ?
 It's really simple to use. First you have to declare a ReactPhysic element and initialize it. Then you have to declare a ReactEventListener event, no need to initialize it.
+
 After that, add the listener to the react physic engine using setEventListener.
-Then you just have to create an Actor with a rigidbody and a collision component. I'll take the same example as "How tu use it ?" section of CollisionComponent documentation. You tell that this component is a trigger by using setIsTrigger on the collider of the component.
+
+Then you have to create an Actor with a rigidbody and a collision component. I'll take the same example as "How tu use it ?" section of CollisionComponent documentation. 
+
+You tell that this component is a trigger by using setIsTrigger on the collider of the component.
 After that, simply call the update of the physic world each frame, and the function will be called when the trigger will be triggered.
 
 //Creation of the physic world and listener
