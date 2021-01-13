@@ -15,7 +15,8 @@ After that, add the listener to the react physic engine using setEventListener.
 Then you just have to create an Actor with a rigidbody and a collision component. I'll take the same example as "How tu use it ?" section of CollisionComponent documentation. You tell that this component is a trigger by using setIsTrigger on the collider of the component.
 After that, simply call the update of the physic world each frame, and the function will be called when the trigger will be triggered.
 
-//Creation of the physic world and listener.
+//Creation of the physic world and listener
+
 ReactPhysic* _reactPhysic = new ReactPhysic();
 ReactEventListener _listener;
 _reactPhysic->GetPhysicWorld()->setEventListener(&_listener);
@@ -48,6 +49,7 @@ reactphysics3d::Transform baseCollisionTransform(reactphysics3d::Vector3::zero()
 colisionComponent->SetCollider(rigidbodyPlane->GetRigidBody()->addCollider(boxShape, baseCollisionTransform));
 
 //set the collision as a trigger
+
 colisionComponent->GetCollider()->setIsTrigger(true);
 
 actor->addComponent(colisionComponent);
