@@ -17,39 +17,39 @@ After that, simply call the update of the physic world each frame, and the funct
 
 //Creation of the physic world and listener
 
-ReactPhysic* _reactPhysic = new ReactPhysic();
-ReactEventListener _listener;
-_reactPhysic->GetPhysicWorld()->setEventListener(&_listener);
+`ReactPhysic* _reactPhysic = new ReactPhysic();`
+`ReactEventListener _listener;`
+`_reactPhysic->GetPhysicWorld()->setEventListener(&_listener);`
 
 //Creation of the actor with a rigidbody and a collision component
 //Create a plane
 
-Plane* plane = new Plane(Init, m_BackgroundMode, "plane1");
+`Plane* plane = new Plane(Init, m_BackgroundMode, "plane1");`
 
-plane1->setPosition(float3(0, 0, 0));
+`plane1->setPosition(float3(0, 0, 0));`
 
 //rb
 
-reactphysics3d::Transform planeTransform(reactphysics3d::Vector3(0, 0, 0), reactphysics3d::Quaternion::identity());
+`reactphysics3d::Transform planeTransform(reactphysics3d::Vector3(0, 0, 0), reactphysics3d::Quaternion::identity());`
 
-RigidbodyComponent* rigidbodyPlane = new RigidbodyComponent(plane ->GetActor(), planeTransform, _reactPhysic->GetPhysicWorld());
+`RigidbodyComponent* rigidbodyPlane = new RigidbodyComponent(plane ->GetActor(), planeTransform, _reactPhysic->GetPhysicWorld());`
 
-rigidbody->GetRigidBody()->setType(BodyType::STATIC);
+`rigidbody->GetRigidBody()->setType(BodyType::STATIC);`
 
-planeTransform->addComponent(rigidbody);
+`planeTransform->addComponent(rigidbody);`
 
 //collision
 
-BoxShape* boxShape = _reactPhysic->GetPhysicCommon()->createBoxShape(reactphysics3d::Vector3(2.5, 2.5, 2.5));
+`BoxShape* boxShape = _reactPhysic->GetPhysicCommon()->createBoxShape(reactphysics3d::Vector3(2.5, 2.5, 2.5));`
 
-CollisionComponent* colisionComponent = new CollisionComponent(plane->GetActor(), boxShape);
+`CollisionComponent* colisionComponent = new CollisionComponent(plane->GetActor(), boxShape);`
 
-reactphysics3d::Transform baseCollisionTransform(reactphysics3d::Vector3::zero(), reactphysics3d::Quaternion::identity());
+`reactphysics3d::Transform baseCollisionTransform(reactphysics3d::Vector3::zero(), reactphysics3d::Quaternion::identity());`
 
-colisionComponent->SetCollider(rigidbodyPlane->GetRigidBody()->addCollider(boxShape, baseCollisionTransform));
+`colisionComponent->SetCollider(rigidbodyPlane->GetRigidBody()->addCollider(boxShape, baseCollisionTransform));`
 
 //set the collision as a trigger
 
-colisionComponent->GetCollider()->setIsTrigger(true);
+`colisionComponent->GetCollider()->setIsTrigger(true);`
 
-actor->addComponent(colisionComponent);
+`actor->addComponent(colisionComponent);`
