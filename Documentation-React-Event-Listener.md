@@ -3,6 +3,13 @@ This class inherit directly from the EventListener of ReactPhysics3D. In order t
 
 ***
 ### This is the function that inherit from EventListener. It will be called as soon as the trigger will be triggered.
+The function with return an OverlapCallback element holding a callbackData.
+
+This callback contains the number of overlaping element and each overlap pair.
+
+Each pair contains both rigidbody and collider in conflict, plus they also contains a type that indicate if the collision just started, is ongoing, or is ending.
+
+For more information please refer to the documentation of react physic about [Overlap Pairs](https://www.reactphysics3d.com/documentation/api/html/classreactphysics3d_1_1_overlap_callback_1_1_overlap_pair.html).
 
     virtual void onTrigger(const OverlapCallback::CallbackData& callbackData) override;
 
