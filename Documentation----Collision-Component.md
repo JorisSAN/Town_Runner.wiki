@@ -50,7 +50,7 @@
 
 ***
 ### A vector of all the collision shape of the Actor (at least one). CollisionShape is a class of ReactPhysic3D.
-    std::vector<CollisionShape*> _collisionShape
+    CollisionShape _collisionShape
 
 ***
 ### The collider of the rigidbody. Collider is a class of ReactPhysic3D.
