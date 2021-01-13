@@ -9,14 +9,6 @@
     CollisionComponent(Actor* ownerP, CollisionShape* collisionShape, int updateOrder)
 
 ***
-## Class constructor. Call parent class constructor with ownerP. Add assign collisionShape to _collisionsShape vector.
-    CollisionComponent(Actor* ownerP, std::vector<CollisionShape*> collisionShape)
-
-***
-### Class constructor. Call parent class constructor with ownerP and updateOrder. Add assign collisionShape to _collisionsShape vector.
-    CollisionComponent(Actor* ownerP, std::vector<CollisionShape*> collisionShape, int updateOrder)
-   
-***
 ### Delete this functionality.
     CollisionComponent() = delete
 
@@ -42,19 +34,11 @@
 
 ***
 ### Setter for the _collisionsShape.
-    void SetCollisionShape(std::vector<CollisionShape*> collisionShape)
+    void SetCollisionShape(CollisionShape collisionShape)
 
 ***
 ### Getter for the _collisionsShape.
-    std::vector<CollisionShape*> GetCollisionShape()
-
-***
-### Add a collisionShape to _collisionsShape.
-    void AddCollisionShape(CollisionShape* collisionShape)
-
-***
-### Remove a collisionShape from  _collisionsShape.
-    void RemoveCollisionShape(CollisionShape* collisionShape)
+    CollisionShape* GetCollisionShape()
 
 ***
 ### Setter for _collider.
