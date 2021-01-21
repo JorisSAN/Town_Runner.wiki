@@ -15,4 +15,4 @@ You should use the return value to control the continuation of the ray. The retu
 
 
 ***
-If you want to have severals behaviours for your recast, you can create as many MyRaycastCallback's style class as you want, just remeber to make it inherits from RaycastCallback and to specialize the function.
+If you want to have severals behaviours for your raycast, you can create as many MyRaycastCallback's style class as you want, just remeber to make it inherits from RaycastCallback and to specialize the function.
