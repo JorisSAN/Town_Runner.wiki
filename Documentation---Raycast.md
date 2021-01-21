@@ -97,4 +97,4 @@ It's really simple to use, first create a start and end point, then create a Ray
 
 `// Raycast test`
 
-`_reactPhysic->GetPhysicWorld()->raycast(ray.GetRay(), &callbackObject);`
+`ray1.UseRaycast(_reactPhysic->GetPhysicWorld(), callbackObject);`
