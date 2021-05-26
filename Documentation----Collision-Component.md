@@ -1,4 +1,4 @@
-## Component that handles the rigidbody for an Actor with the help of ReactPhysic3D engine. This class is child class of Component (rajouter lien). This class requires a RigidBody Component to work
+## Component that handles the rigidbody for an Actor with the help of ReactPhysic3D engine. This class is child class of Component. This class requires a RigidBody Component to work
 
 ***
 ### Class constructor. Call parent class constructor with ownerP. Add the collisionShape to _collisionsShape vector and set _collider to nullptr.
